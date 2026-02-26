@@ -114,8 +114,6 @@
           </ul>
         </nav>
       </div>
-
-      <div v-else class="alert alert-info py-2">No workouts available.</div>
     </div>
   </div>
 </template>
